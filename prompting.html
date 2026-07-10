@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creating Effective Prompts — DPSY2543</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="site-title">Responsible Use of Generative AI in Learning
+      <span class="subtitle">DPSY2543 Educational Psychology</span>
+    </a>
+  </div>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="framework.html">The 4Ds</a>
+    <a href="prompting.html" class="active">Prompting</a>
+    <a href="summarising.html">Summarising</a>
+    <a href="paraphrasing.html">Paraphrasing</a>
+    <a href="proofreading.html">Proofreading</a>
+    <a href="models.html">Choosing a Model</a>
+    <a href="export-history.html">Proof of Work</a>
+    <a href="activities.html">Activities</a>
+    <a href="diligence.html">Diligence &amp; Policy</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="page-tags"><span>Skill</span><span>Description (2nd D)</span></div>
+  <h1>Creating effective prompts</h1>
+
+  <p class="lede">Vague prompts get vague, generic answers. Good prompting is a skill, and it's the second of the 4 Ds: <a href="framework.html">Description</a> — communicating clearly with AI so it actually understands what you need.</p>
+
+  <h2>CLEAR</h2>
+  <p>A well-established framework for prompting is <strong>CLEAR</strong> (Lo, 2023):</p>
+  <ul>
+    <li><strong>C — Concise</strong>: use simple, direct language. Cut anything the AI doesn't need to know.</li>
+    <li><strong>L — Logical</strong>: put your prompt in a coherent order. If you want steps, ask for steps.</li>
+    <li><strong>E — Explicit</strong>: say exactly what format, tone, length, or role you want. Give an example if you can.</li>
+    <li><strong>A — Adaptive</strong>: if the first answer isn't useful, rephrase or break your question into smaller parts rather than giving up.</li>
+    <li><strong>R — Reflective</strong>: check the output for accuracy before you trust it. Notice what worked so you prompt better next time.</li>
+  </ul>
+
+  <h3>Example — weak vs. strong prompt</h3>
+  <p><strong>Weak:</strong> <em>"Tell me about motivation."</em></p>
+  <p><strong>Strong (CLEAR):</strong></p>
+  <div class="prompt-box">I'm a diploma-level psychology student. Explain the difference between intrinsic and extrinsic motivation in 150 words, using one classroom example for each. Keep the language simple, no jargon.</div>
+
+  <h2>PARTS — a concrete checklist</h2>
+  <p>CLEAR gives you the principles. If you want a checklist of what to actually type, Monash University's (n.d.-a) prompting guide offers a similar structure called <strong>PARTS</strong>:</p>
+
+  <table>
+    <thead><tr><th>Element</th><th>What to specify</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>P</strong>ersona</td><td>Your role</td><td>"I am a diploma-level psychology student..."</td></tr>
+      <tr><td><strong>A</strong>im</td><td>What you want</td><td>"...preparing three practice exam questions..."</td></tr>
+      <tr><td><strong>R</strong>ecipients</td><td>Who the audience is</td><td>"...for a first-year level..."</td></tr>
+      <tr><td><strong>T</strong>heme</td><td>Tone, style, related parameters</td><td>"...formal tone, include citations..."</td></tr>
+      <tr><td><strong>S</strong>tructure</td><td>How the response should look</td><td>"...present as a numbered list."</td></tr>
+    </tbody>
+  </table>
+  <p>The two frameworks overlap — use whichever is easier for you to remember. Both point at the same underlying principle: the more specific and detailed your prompt, the more useful the response.</p>
+
+  <div class="callout">
+    <span class="callout-label">Prompting is a cycle, not a one-shot</span>
+    <p>Craft a prompt → critically read the response → refine the prompt if needed → use the output. If the first answer is too generic, try narrowing the topic, specifying the audience, or asking for a different format, rather than accepting whatever comes back first (Monash University, n.d.-a).</p>
+  </div>
+
+  <h2>Two techniques worth knowing</h2>
+  <p><strong>Shot-based prompting</strong> — give the AI an example of the kind of response you want (a "one-shot" prompt), or several examples ("multi-shot"), to guide its output more precisely.</p>
+  <p><strong>Prompt chaining</strong> — instead of asking for everything in one complex prompt, break the task into a sequence: e.g. first ask for a summary, then ask it to analyse the summary, then ask it to build on that analysis. This tends to produce more focused, accurate results than one large request (Monash University, n.d.-a).</p>
+
+  <h2 id="ollama">A note on local AI tools (optional)</h2>
+  <div class="callout">
+    <span class="callout-label">Optional / advanced</span>
+    <p>Everything above works with any AI chat tool in a browser (ChatGPT, Claude, Gemini). If you're curious about running an AI model entirely on your own laptop — no account, no internet connection needed once installed — tools like <a href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> let you do that. It involves installing software and downloading a model file (several gigabytes), so it's not something to attempt for the first time under time pressure. Worth exploring in your own time if you're interested in how these models actually run, but not required for this course.</p>
+  </div>
+
+  <h2>References</h2>
+  <div class="references">
+    <p>Lo, L. S. (2023). The CLEAR path: A framework for enhancing information literacy through prompt engineering. <em>The Journal of Academic Librarianship, 49</em>(4), 102720. https://doi.org/10.1016/j.acalib.2023.102720</p>
+    <p>Monash University. (n.d.-a). <em>Creating effective prompts with AI</em>. Student Academic Success. https://www.monash.edu/student-academic-success/learning-with-ai/practical-skills/creating-effective-prompts</p>
+  </div>
+
+  <div class="next-prev">
+    <a href="framework.html"><span class="label">← Back</span>The 4Ds</a>
+    <a href="summarising.html"><span class="label">Next →</span>Summarising</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  DPSY2543 Educational Psychology &middot; Prepared for Week 11, Part 2
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+title: Responsible Use of Generative AI in Learning
+description: DPSY2543 Educational Psychology — Week 11 resource site
+
+# Keep the instructor answer key and the raw lesson markdown out of the published site.
+# GitHub Pages builds every file in the repo by default (via Jekyll) unless excluded here.
+exclude:
+  - week11_responsible_genai_use_ANSWER_KEY.md
+  - week11_responsible_genai_use_student_handout.md
+  - README.md
